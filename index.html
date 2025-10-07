@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HOST Academy</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css">
+  <meta name="theme-color" content="#0b4a8b">
+</head>
+<body>
+<header>
+  <h1>HOST — House of Sports Talents</h1>
+  <p class="tag">Where Sports, Values & Future Skills Grow</p>
+</header>
+
+<nav id="tabs">
+  <button data-tab="home" class="active">Home</button>
+  <button data-tab="roster">Roster</button>
+  <button data-tab="sessions">Sessions</button>
+  <button data-tab="attendance">Attendance</button>
+  <button data-tab="announcements">Announcements</button>
+</nav>
+
+<main>
+  <section id="home" class="tab active">
+    <div class="card">
+      <h2>Welcome</h2>
+      <p>Fast, free app for parents & coaches. Works offline after first sync.</p>
+      <div id="syncBox">
+        <button id="syncBtn">↻ Sync Now</button>
+        <span id="lastSync">Never synced</span>
+      </div>
+    </div>
+    <div class="grid">
+      <div class="card">
+        <h3>Stats (Last 30d)</h3>
+        <ul id="statList"></ul>
+      </div>
+      <div class="card">
+        <h3>Next Session</h3>
+        <div id="nextSession">Loading…</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="roster" class="tab">
+    <h2>Roster</h2>
+    <input id="rosterSearch" placeholder="Search by child name…"/>
+    <ul id="rosterList" class="list"></ul>
+  </section>
+
+  <section id="sessions" class="tab">
+    <h2>Sessions</h2>
+    <ul id="sessionList" class="list"></ul>
+  </section>
+
+  <section id="attendance" class="tab">
+    <h2>Take Attendance</h2>
+    <div class="row">
+      <input id="attDate" type="date"/>
+      <select id="attSession"></select>
+    </div>
+    <ul id="attList" class="list"></ul>
+    <button id="submitAttendance">Submit Attendance</button>
+    <div id="attResult" class="muted"></div>
+  </section>
+
+  <section id="announcements" class="tab">
+    <h2>Announcements</h2>
+    <textarea id="msg" rows="3" placeholder="Type a short announcement (visible to all)…"></textarea>
+    <button id="postMsg">Post</button>
+    <ul id="msgList" class="list"></ul>
+  </section>
+</main>
+
+<footer>
+  <small>© HOST Academy</small>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

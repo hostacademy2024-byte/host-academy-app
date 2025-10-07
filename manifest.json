@@ -1,0 +1,9 @@
+{
+  "name": "HOST Academy",
+  "short_name": "HOST",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b4a8b",
+  "theme_color": "#0b4a8b",
+  "icons": []
+}
