@@ -19,3 +19,15 @@ button:hover{filter:brightness(1.1)}
 .muted{opacity:.75;margin-top:6px}
 #syncBox{display:flex;gap:10px;align-items:center}
 footer{padding:12px;text-align:center;opacity:.7}
+/* Quick Actions styling */
+.card.actions .row { gap: 10px; flex-wrap: wrap; }
+a.btn {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  background: #1c4a7a;
+  color: #eaf3ff;
+  text-decoration: none;
+  border: 1px solid #2a5f98;
+}
+a.btn:hover { filter: brightness(1.1); }
